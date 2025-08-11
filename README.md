@@ -1,12 +1,1 @@
 # amazon-clone-project-using-javascript
--DOM methods and properties
--Arrays method
--Modules
--Normalization of data
--Using external library(DayJs)
--MVC (Model View Control)
--Jasmine Testing Framework
--Object Oreinted Programming
--Using Backend/API
--Error Handling
--Handling Async code
